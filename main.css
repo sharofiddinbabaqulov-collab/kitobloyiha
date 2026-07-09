@@ -1,0 +1,689 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Rasmlar va joylagichlar uchun umumiy vizual ko'rinish */
+.img-placeholder,
+.book-cover {
+    background-color: #3a3a3a;
+    color: #dfb15b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    border: 1px dashed #dfb15b;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+/* 1. Header & Hero Section */
+.hero-section {
+    background: linear-gradient(to bottom, #000000, #161616);
+    color: #ffffff;
+    padding: 20px 5%;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #dfb15b;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #dfb15b;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-pic {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #dfb15b;
+    color: #000;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    color: #dfb15b;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #bbbbbb;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 14px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #dfb15b;
+    background: #222;
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-container button {
+    padding: 10px 20px;
+    background-color: #dfb15b;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+.best-picks {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.best-picks h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.book-card {
+    text-align: left;
+}
+
+.book-cover {
+    height: 280px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.book-card h3 {
+    font-size: 16px;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.book-card p {
+    font-size: 13px;
+    color: #777;
+}
+
+.pagination-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid #dfb15b;
+}
+
+.dot.active {
+    background-color: #dfb15b;
+}
+
+/* 3. Favorite Reads Section */
+.fav-reads {
+    background-color: #050505;
+    color: #ffffff;
+    padding: 60px 5%;
+}
+
+.fav-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.fav-left,
+.fav-right {
+    flex: 1;
+    min-width: 300px;
+}
+
+.fav-right h2 {
+    color: #dfb15b;
+    margin-bottom: 15px;
+}
+
+.fav-right p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.stat-item h3 {
+    color: #dfb15b;
+    font-size: 24px;
+}
+
+.stat-item p {
+    color: #888;
+    margin: 0;
+    font-size: 12px;
+}
+
+.explore-btn {
+    padding: 10px 25px;
+    background: transparent;
+    border: 1px solid #dfb15b;
+    color: #dfb15b;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.explore-btn:hover {
+    background: #dfb15b;
+    color: #000;
+}
+
+/* 4. Footer */
+.footer {
+    background-color: #000000;
+    color: #777;
+    padding: 30px 5% 15px;
+    font-size: 12px;
+}
+
+.footer-top {
+    margin-bottom: 15px;
+}
+ .footer-logo {
+    color: #dfb15b;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.footer-divider {
+    border: 0;
+    height: 2px;
+    background: #00a2ff;
+    /* Rasm pastidagi ko'k chiziq */
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+/* 1. Header & Hero Section - Yangilangan Fon Stillari */
+.hero-section {
+    position: relative;
+    /* Qora va to'q jigarrang/oltinrang gradient uyg'unligi */
+    background: radial-gradient(circle at 50% 30%, #251f12 0%, #050505 70%);
+    color: #ffffff;
+    padding: 20px 5% 120px;
+    /* Pastki qismga rasm va o'tish uchun joy */
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Orqadagi tarqoq yorug'lik va oltin zarralar effekti */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        radial-gradient(rgba(223, 177, 91, 0.15) 15%, transparent 20%),
+        radial-gradient(rgba(223, 177, 91, 0.1) 10%, transparent 15%);
+    background-size: 60px 60px, 40px 40px;
+    background-position: 0 0, 30px 30px;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Rasm markazidagi oq yirtilgan qog'oz / to'lqinsimon o'tish effekti */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    /* To'lqinsimon va kesik shakl hosil qilish */
+    clip-path: polygon(0% 60%, 15% 45%, 35% 70%, 50% 50%, 65% 75%, 85% 55%, 100% 70%, 100% 100%, 0% 100%);
+}
+
+/* Umumiy stillar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Rasmlar va joylagichlar uchun umumiy vizual ko'rinish */
+.img-placeholder,
+.book-cover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* 1. Header & Hero Section */
+.hero-section {
+    position: relative;
+    background: radial-gradient(circle at 50% 30%, #251f12 0%, #050505 70%);
+    color: #ffffff;
+    padding: 20px 5% 120px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Orqadagi tarqoq yorug'lik va oltin zarralar effekti */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        radial-gradient(rgba(223, 177, 91, 0.15) 15%, transparent 20%),
+        radial-gradient(rgba(223, 177, 91, 0.1) 10%, transparent 15%);
+    background-size: 60px 60px, 40px 40px;
+    background-position: 0 0, 30px 30px;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Rasm markazidagi oq yirtilgan qog'oz / to'lqinsimon o'tish effekti */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    clip-path: polygon(0% 60%, 15% 45%, 35% 70%, 50% 50%, 65% 75%, 85% 55%, 100% 70%, 100% 100%, 0% 100%);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #dfb15b;
+    font-weight: bold;
+}
+
+/* Logotip ichidagi rasm */
+/* Logotip ichidagi rasm o'lchamini kattalashtirish */
+.logo .img-placeholder {
+    border: none !important;
+    background: transparent !important;
+    width: 150px !important;  /* Kengligi 150px */
+    height: 100px !important; /* Balandligi 100px */
+}
+
+.logo .img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Rasm qiyshayib ketmasdan joylashadi */
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #dfb15b;
+}
+ .nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-pic {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content h1 {
+    color: #dfb15b;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #bbbbbb;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 14px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #dfb15b;
+    background: #222;
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-container button {
+    padding: 10px 20px;
+    background-color: #dfb15b;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Markazdagi Katta Ochiq Kitob Rasmi */
+.hero-book-img .img-placeholder {
+    background: transparent !important;
+    border: none !important;
+    height: auto !important; /* Kichrayib qolmasligi uchun */
+}
+
+.hero-book-img .img-placeholder img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: contain;
+}
+
+/* 2. Best Picks Section */
+.best-picks {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.best-picks h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.book-card {
+    text-align: left;
+}
+
+/* To'rtdagi kitoblar muqovasi */
+.book-cover {
+    height: 280px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background-color: #f5f5f5;
+    border: none;
+}
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-card h3 {
+    font-size: 16px;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.book-card p {
+    font-size: 13px;
+    color: #777;
+}
+
+.pagination-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid #dfb15b;
+}
+
+.dot.active {
+    background-color: #dfb15b;
+}
+
+/* 3. Favorite Reads Section */
+.fav-reads {
+    background-color: #050505;
+    color: #ffffff;
+    padding: 60px 5%;
+}
+
+.fav-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.fav-left,
+.fav-right {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Sevimli kitoblar bo'limidagi rasm */
+.fav-left .img-placeholder {
+    background: transparent !important;
+    border: none !important;
+    height: auto !important;
+}
+
+.fav-left .img-placeholder img {
+    width: 100%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.fav-right h2 {
+    color: #dfb15b;
+    margin-bottom: 15px;
+}
+
+.fav-right p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.stat-item h3 {
+    color: #dfb15b;
+    font-size: 24px;
+}
+
+.stat-item p {
+    color: #888;
+    margin: 0;
+    font-size: 12px;
+}
+
+.explore-btn {
+    padding: 10px 25px;
+    background: transparent;
+    border: 1px solid #dfb15b;
+    color: #dfb15b;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.explore-btn:hover {
+    background: #dfb15b;
+    color: #000;
+}
+
+/* 4. Footer */
+.footer {
+    background-color: #000000;
+    color: #777;
+    padding: 30px 5% 15px;
+    font-size: 12px;
+}
+
+.footer-top {
+    margin-bottom: 15px;
+}
+
+.footer-logo {
+    color: #dfb15b;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.footer-divider {
+    border: 0;
+    height: 2px;
+    background: #00a2ff;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
